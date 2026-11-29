@@ -1,6 +1,6 @@
 {
   "day": "2026-11-29",
-  "updatedAt": "2026-11-28T19:33:14.332Z",
+  "updatedAt": "2026-11-29T01:52:09.564Z",
   "records": [
     {
       "v": 1,
@@ -1529,6 +1529,198 @@
         "seen": [
           13,
           13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401874994",
+      "kickoff": "2026-11-29T19:45:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "2572",
+        "name": "Como"
+      },
+      "away": {
+        "id": "111",
+        "name": "Juventus"
+      },
+      "predicted": {
+        "at": "2026-11-29T01:52:09.564Z",
+        "lambda": [
+          1.371,
+          0.872
+        ],
+        "probs": [
+          0.4773,
+          0.2917,
+          0.2311
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          0,
+          0.1379
+        ],
+        "over25": 0.3887,
+        "btts": 0.4417,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          12,
+          12
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401876389",
+      "kickoff": "2026-11-29T19:45:00.000Z",
+      "league": "fra.1",
+      "home": {
+        "id": "167",
+        "name": "Lyon"
+      },
+      "away": {
+        "id": "174",
+        "name": "AS Monaco"
+      },
+      "predicted": {
+        "at": "2026-11-29T01:52:09.564Z",
+        "lambda": [
+          1.495,
+          0.923
+        ],
+        "probs": [
+          0.4983,
+          0.2763,
+          0.2254
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1303
+        ],
+        "over25": 0.4349,
+        "btts": 0.4748,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          11,
+          11
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401882788",
+      "kickoff": "2026-11-29T20:00:00.000Z",
+      "league": "esp.1",
+      "home": {
+        "id": "89",
+        "name": "Real Sociedad"
+      },
+      "away": {
+        "id": "243",
+        "name": "Sevilla"
+      },
+      "predicted": {
+        "at": "2026-11-29T01:52:09.564Z",
+        "lambda": [
+          2.106,
+          1.502
+        ],
+        "probs": [
+          0.5107,
+          0.2201,
+          0.2692
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.0909
+        ],
+        "over25": 0.6987,
+        "btts": 0.6878,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401885387",
+      "kickoff": "2026-11-29T20:30:00.000Z",
+      "league": "por.1",
+      "home": {
+        "id": "437",
+        "name": "FC Porto"
+      },
+      "away": {
+        "id": "2250",
+        "name": "Sporting CP"
+      },
+      "predicted": {
+        "at": "2026-11-29T01:52:09.564Z",
+        "lambda": [
+          1.599,
+          0.831
+        ],
+        "probs": [
+          0.5485,
+          0.2641,
+          0.1874
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          0,
+          0.1337
+        ],
+        "over25": 0.4382,
+        "btts": 0.4574,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          11,
+          11
         ]
       },
       "market": null,
