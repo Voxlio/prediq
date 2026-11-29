@@ -1,0 +1,198 @@
+{
+  "day": "2026-11-30",
+  "updatedAt": "2026-11-29T19:56:43.917Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401888239",
+      "kickoff": "2026-11-30T16:00:00.000Z",
+      "league": "tur.1",
+      "home": {
+        "id": "789",
+        "name": "Goztepe"
+      },
+      "away": {
+        "id": "997",
+        "name": "Trabzonspor"
+      },
+      "predicted": {
+        "at": "2026-11-29T19:56:43.917Z",
+        "lambda": [
+          1.067,
+          1.507
+        ],
+        "probs": [
+          0.261,
+          0.2725,
+          0.4664
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1299
+        ],
+        "over25": 0.4751,
+        "btts": 0.518,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          12,
+          12
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875095",
+      "kickoff": "2026-11-30T17:30:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "113",
+        "name": "Lecce"
+      },
+      "away": {
+        "id": "105",
+        "name": "Atalanta"
+      },
+      "predicted": {
+        "at": "2026-11-29T19:56:43.917Z",
+        "lambda": [
+          1.129,
+          1.949
+        ],
+        "probs": [
+          0.2107,
+          0.2309,
+          0.5584
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1074
+        ],
+        "over25": 0.5942,
+        "btts": 0.5864,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          12,
+          12
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401888237",
+      "kickoff": "2026-11-30T18:00:00.000Z",
+      "league": "tur.1",
+      "home": {
+        "id": "1895",
+        "name": "Besiktas"
+      },
+      "away": {
+        "id": "432",
+        "name": "Galatasaray"
+      },
+      "predicted": {
+        "at": "2026-11-29T19:56:43.917Z",
+        "lambda": [
+          1.83,
+          1.917
+        ],
+        "probs": [
+          0.3705,
+          0.2243,
+          0.4052
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.0877
+        ],
+        "over25": 0.7224,
+        "btts": 0.721,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          12,
+          12
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875019",
+      "kickoff": "2026-11-30T19:45:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "2925",
+        "name": "Cagliari"
+      },
+      "away": {
+        "id": "103",
+        "name": "AC Milan"
+      },
+      "predicted": {
+        "at": "2026-11-29T19:56:43.917Z",
+        "lambda": [
+          0.868,
+          1.886
+        ],
+        "probs": [
+          0.1612,
+          0.2317,
+          0.6071
+        ],
+        "pick": "away",
+        "score": [
+          0,
+          1,
+          0.1139
+        ],
+        "over25": 0.5194,
+        "btts": 0.4984,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          12,
+          12
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
