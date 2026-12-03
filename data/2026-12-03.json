@@ -1,0 +1,54 @@
+{
+  "day": "2026-12-03",
+  "updatedAt": "2026-12-03T01:37:47.573Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401878749",
+      "kickoff": "2026-12-03T20:00:00.000Z",
+      "league": "eng.1",
+      "home": {
+        "id": "367",
+        "name": "Tottenham Hotspur"
+      },
+      "away": {
+        "id": "370",
+        "name": "Fulham"
+      },
+      "predicted": {
+        "at": "2026-12-03T01:37:47.573Z",
+        "lambda": [
+          1.165,
+          0.779
+        ],
+        "probs": [
+          0.4408,
+          0.3213,
+          0.238
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          0,
+          0.1589
+        ],
+        "over25": 0.3082,
+        "btts": 0.3802,
+        "conf": {
+          "level": 2,
+          "word": "medium"
+        },
+        "seen": [
+          12,
+          12
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
