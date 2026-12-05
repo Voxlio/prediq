@@ -1,6 +1,6 @@
 {
   "day": "2026-12-06",
-  "updatedAt": "2026-12-05T17:45:00.686Z",
+  "updatedAt": "2026-12-05T23:50:38.460Z",
   "records": [
     {
       "v": 1,
@@ -1145,6 +1145,246 @@
         "seen": [
           14,
           14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401885381",
+      "kickoff": "2026-12-06T18:00:00.000Z",
+      "league": "por.1",
+      "home": {
+        "id": "12216",
+        "name": "Estoril"
+      },
+      "away": {
+        "id": "5309",
+        "name": "Vitória de Guimaraes"
+      },
+      "predicted": {
+        "at": "2026-12-05T23:50:38.460Z",
+        "lambda": [
+          1.042,
+          1.489
+        ],
+        "probs": [
+          0.2576,
+          0.2749,
+          0.4675
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1309
+        ],
+        "over25": 0.4641,
+        "btts": 0.5087,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          11,
+          12
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401874995",
+      "kickoff": "2026-12-06T19:45:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "103",
+        "name": "AC Milan"
+      },
+      "away": {
+        "id": "115",
+        "name": "Parma"
+      },
+      "predicted": {
+        "at": "2026-12-05T23:50:38.460Z",
+        "lambda": [
+          2.424,
+          0.567
+        ],
+        "probs": [
+          0.781,
+          0.1552,
+          0.0638
+        ],
+        "pick": "home",
+        "score": [
+          2,
+          0,
+          0.1477
+        ],
+        "over25": 0.5747,
+        "btts": 0.3984,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401876383",
+      "kickoff": "2026-12-06T19:45:00.000Z",
+      "league": "fra.1",
+      "home": {
+        "id": "176",
+        "name": "Marseille"
+      },
+      "away": {
+        "id": "2502",
+        "name": "Nice"
+      },
+      "predicted": {
+        "at": "2026-12-05T23:50:38.460Z",
+        "lambda": [
+          2.381,
+          1.455
+        ],
+        "probs": [
+          0.5764,
+          0.2013,
+          0.2224
+        ],
+        "pick": "home",
+        "score": [
+          2,
+          1,
+          0.089
+        ],
+        "over25": 0.7367,
+        "btts": 0.7001,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          12,
+          12
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401882784",
+      "kickoff": "2026-12-06T20:00:00.000Z",
+      "league": "esp.1",
+      "home": {
+        "id": "1068",
+        "name": "Atlético Madrid"
+      },
+      "away": {
+        "id": "244",
+        "name": "Real Betis"
+      },
+      "predicted": {
+        "at": "2026-12-05T23:50:38.460Z",
+        "lambda": [
+          1.802,
+          0.908
+        ],
+        "probs": [
+          0.5782,
+          0.242,
+          0.1799
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1154
+        ],
+        "over25": 0.5088,
+        "btts": 0.5047,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          15,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401885380",
+      "kickoff": "2026-12-06T20:30:00.000Z",
+      "league": "por.1",
+      "home": {
+        "id": "12698",
+        "name": "FC Famalicao"
+      },
+      "away": {
+        "id": "21607",
+        "name": "Académico de Viseu"
+      },
+      "predicted": {
+        "at": "2026-12-05T23:50:38.460Z",
+        "lambda": [
+          1.364,
+          1.025
+        ],
+        "probs": [
+          0.438,
+          0.2878,
+          0.2742
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1359
+        ],
+        "over25": 0.4273,
+        "btts": 0.4849,
+        "conf": {
+          "level": 2,
+          "word": "medium"
+        },
+        "seen": [
+          12,
+          12
         ]
       },
       "market": null,
