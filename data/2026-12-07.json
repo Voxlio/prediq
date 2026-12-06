@@ -1,0 +1,294 @@
+{
+  "day": "2026-12-07",
+  "updatedAt": "2026-12-06T23:55:48.884Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401888235",
+      "kickoff": "2026-12-07T17:00:00.000Z",
+      "league": "tur.1",
+      "home": {
+        "id": "6870",
+        "name": "Kasimpasa"
+      },
+      "away": {
+        "id": "789",
+        "name": "Goztepe"
+      },
+      "predicted": {
+        "at": "2026-12-06T23:55:48.884Z",
+        "lambda": [
+          1.207,
+          1.306
+        ],
+        "probs": [
+          0.3343,
+          0.2842,
+          0.3815
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1354
+        ],
+        "over25": 0.4593,
+        "btts": 0.5185,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875011",
+      "kickoff": "2026-12-07T17:30:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "17530",
+        "name": "Venezia"
+      },
+      "away": {
+        "id": "3997",
+        "name": "Sassuolo"
+      },
+      "predicted": {
+        "at": "2026-12-06T23:55:48.884Z",
+        "lambda": [
+          1.224,
+          1.269
+        ],
+        "probs": [
+          0.3463,
+          0.2858,
+          0.3678
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1361
+        ],
+        "over25": 0.4544,
+        "btts": 0.5152,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875107",
+      "kickoff": "2026-12-07T19:45:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "109",
+        "name": "Fiorentina"
+      },
+      "away": {
+        "id": "2925",
+        "name": "Cagliari"
+      },
+      "predicted": {
+        "at": "2026-12-06T23:55:48.884Z",
+        "lambda": [
+          1.336,
+          1.088
+        ],
+        "probs": [
+          0.4158,
+          0.2878,
+          0.2964
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1365
+        ],
+        "over25": 0.4366,
+        "btts": 0.4966,
+        "conf": {
+          "level": 2,
+          "word": "medium"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878317",
+      "kickoff": "2026-12-07T20:00:00.000Z",
+      "league": "sco.1",
+      "home": {
+        "id": "258",
+        "name": "Hibernian"
+      },
+      "away": {
+        "id": "257",
+        "name": "Rangers"
+      },
+      "predicted": {
+        "at": "2026-12-06T23:55:48.884Z",
+        "lambda": [
+          0.961,
+          1.943
+        ],
+        "probs": [
+          0.1749,
+          0.2284,
+          0.5967
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1085
+        ],
+        "over25": 0.5548,
+        "btts": 0.535,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          16,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401882778",
+      "kickoff": "2026-12-07T20:00:00.000Z",
+      "league": "esp.1",
+      "home": {
+        "id": "243",
+        "name": "Sevilla"
+      },
+      "away": {
+        "id": "99",
+        "name": "Málaga"
+      },
+      "predicted": {
+        "at": "2026-12-06T23:55:48.884Z",
+        "lambda": [
+          2.145,
+          1.059
+        ],
+        "probs": [
+          0.6161,
+          0.2116,
+          0.1724
+        ],
+        "pick": "home",
+        "score": [
+          2,
+          1,
+          0.0989
+        ],
+        "over25": 0.621,
+        "btts": 0.5824,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401885384",
+      "kickoff": "2026-12-07T20:15:00.000Z",
+      "league": "por.1",
+      "home": {
+        "id": "21613",
+        "name": "Alverca"
+      },
+      "away": {
+        "id": "3696",
+        "name": "Moreirense"
+      },
+      "predicted": {
+        "at": "2026-12-06T23:55:48.884Z",
+        "lambda": [
+          1.424,
+          0.965
+        ],
+        "probs": [
+          0.4688,
+          0.2833,
+          0.2478
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1336
+        ],
+        "over25": 0.4277,
+        "btts": 0.4777,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          12,
+          12
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
