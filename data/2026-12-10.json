@@ -1,0 +1,342 @@
+{
+  "day": "2026-12-10",
+  "updatedAt": "2026-12-10T02:25:33.564Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401915495",
+      "kickoff": "2026-12-10T17:45:00.000Z",
+      "league": "uefa.europa",
+      "home": {
+        "id": "176",
+        "name": "Marseille"
+      },
+      "away": {
+        "id": "85",
+        "name": "Celta Vigo"
+      },
+      "predicted": {
+        "at": "2026-12-10T02:25:33.564Z",
+        "lambda": [
+          1.73,
+          0.956
+        ],
+        "probs": [
+          0.5491,
+          0.2505,
+          0.2004
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1195
+        ],
+        "over25": 0.503,
+        "btts": 0.5133,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          13,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401915511",
+      "kickoff": "2026-12-10T17:45:00.000Z",
+      "league": "uefa.europa",
+      "home": {
+        "id": "441",
+        "name": "Anderlecht"
+      },
+      "away": {
+        "id": "7911",
+        "name": "TSG Hoffenheim"
+      },
+      "predicted": {
+        "at": "2026-12-10T02:25:33.564Z",
+        "lambda": [
+          1.409,
+          1.296
+        ],
+        "probs": [
+          0.3898,
+          0.2721,
+          0.3381
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1294
+        ],
+        "over25": 0.5076,
+        "btts": 0.5562,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          13,
+          12
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401915485",
+      "kickoff": "2026-12-10T20:00:00.000Z",
+      "league": "uefa.europa",
+      "home": {
+        "id": "167",
+        "name": "Lyon"
+      },
+      "away": {
+        "id": "5807",
+        "name": "Union St.-Gilloise"
+      },
+      "predicted": {
+        "at": "2026-12-10T02:25:33.564Z",
+        "lambda": [
+          0.88,
+          1.333
+        ],
+        "probs": [
+          0.2394,
+          0.296,
+          0.4646
+        ],
+        "pick": "away",
+        "score": [
+          0,
+          1,
+          0.1381
+        ],
+        "over25": 0.3807,
+        "btts": 0.4386,
+        "conf": {
+          "level": 2,
+          "word": "medium"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401915492",
+      "kickoff": "2026-12-10T20:00:00.000Z",
+      "league": "uefa.europa",
+      "home": {
+        "id": "131",
+        "name": "Bayer Leverkusen"
+      },
+      "away": {
+        "id": "1895",
+        "name": "Besiktas"
+      },
+      "predicted": {
+        "at": "2026-12-10T02:25:33.564Z",
+        "lambda": [
+          2.369,
+          1.685
+        ],
+        "probs": [
+          0.5273,
+          0.2038,
+          0.2689
+        ],
+        "pick": "home",
+        "score": [
+          2,
+          1,
+          0.0821
+        ],
+        "over25": 0.7696,
+        "btts": 0.7424,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          12,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401915493",
+      "kickoff": "2026-12-10T20:00:00.000Z",
+      "league": "uefa.europa",
+      "home": {
+        "id": "103",
+        "name": "AC Milan"
+      },
+      "away": {
+        "id": "366",
+        "name": "Sunderland"
+      },
+      "predicted": {
+        "at": "2026-12-10T02:25:33.564Z",
+        "lambda": [
+          1.764,
+          0.612
+        ],
+        "probs": [
+          0.6467,
+          0.2358,
+          0.1175
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          0,
+          0.1579
+        ],
+        "over25": 0.4241,
+        "btts": 0.3853,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401915630",
+      "kickoff": "2026-12-10T20:00:00.000Z",
+      "league": "uefa.europa.conf",
+      "home": {
+        "id": "936",
+        "name": "Sint-Truidense"
+      },
+      "away": {
+        "id": "139",
+        "name": "Ajax Amsterdam"
+      },
+      "predicted": {
+        "at": "2026-12-10T02:25:33.564Z",
+        "lambda": [
+          1.327,
+          2.429
+        ],
+        "probs": [
+          0.1922,
+          0.1953,
+          0.6125
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          2,
+          0.0915
+        ],
+        "over25": 0.7239,
+        "btts": 0.6746,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          13,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401915732",
+      "kickoff": "2026-12-10T20:00:00.000Z",
+      "league": "uefa.europa.conf",
+      "home": {
+        "id": "331",
+        "name": "Brighton & Hove Albion"
+      },
+      "away": {
+        "id": "174",
+        "name": "AS Monaco"
+      },
+      "predicted": {
+        "at": "2026-12-10T02:25:33.564Z",
+        "lambda": [
+          1.69,
+          0.834
+        ],
+        "probs": [
+          0.57,
+          0.2533,
+          0.1767
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          0,
+          0.1286
+        ],
+        "over25": 0.4623,
+        "btts": 0.4682,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          14,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
