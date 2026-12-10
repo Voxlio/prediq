@@ -1,0 +1,54 @@
+{
+  "day": "2026-12-11",
+  "updatedAt": "2026-12-10T17:44:12.796Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401888364",
+      "kickoff": "2026-12-11T17:00:00.000Z",
+      "league": "tur.1",
+      "home": {
+        "id": "132334",
+        "name": "Çorum FK"
+      },
+      "away": {
+        "id": "132335",
+        "name": "Amed SFK"
+      },
+      "predicted": {
+        "at": "2026-12-10T17:44:12.796Z",
+        "lambda": [
+          1.648,
+          1.971
+        ],
+        "probs": [
+          0.3216,
+          0.2265,
+          0.4519
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.0923
+        ],
+        "over25": 0.7006,
+        "btts": 0.7003,
+        "conf": {
+          "level": 2,
+          "word": "medium"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
