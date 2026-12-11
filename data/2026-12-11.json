@@ -1,6 +1,6 @@
 {
   "day": "2026-12-11",
-  "updatedAt": "2026-12-10T17:44:12.796Z",
+  "updatedAt": "2026-12-11T08:54:20.821Z",
   "records": [
     {
       "v": 1,
@@ -41,6 +41,342 @@
         "seen": [
           14,
           14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401884704",
+      "kickoff": "2026-12-11T19:30:00.000Z",
+      "league": "ger.1",
+      "home": {
+        "id": "127",
+        "name": "Hamburg SV"
+      },
+      "away": {
+        "id": "133",
+        "name": "Schalke 04"
+      },
+      "predicted": {
+        "at": "2026-12-11T08:54:20.821Z",
+        "lambda": [
+          1.373,
+          0.859
+        ],
+        "probs": [
+          0.4811,
+          0.2917,
+          0.2273
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          0,
+          0.1397
+        ],
+        "over25": 0.3859,
+        "btts": 0.4381,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          12,
+          12
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401874775",
+      "kickoff": "2026-12-11T19:45:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "118",
+        "name": "Udinese"
+      },
+      "away": {
+        "id": "4057",
+        "name": "Frosinone"
+      },
+      "predicted": {
+        "at": "2026-12-11T08:54:20.821Z",
+        "lambda": [
+          1.489,
+          2.181
+        ],
+        "probs": [
+          0.2558,
+          0.2152,
+          0.529
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          2,
+          0.0902
+        ],
+        "over25": 0.7095,
+        "btts": 0.692,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401876375",
+      "kickoff": "2026-12-11T19:45:00.000Z",
+      "league": "fra.1",
+      "home": {
+        "id": "172",
+        "name": "AJ Auxerre"
+      },
+      "away": {
+        "id": "179",
+        "name": "Toulouse"
+      },
+      "predicted": {
+        "at": "2026-12-11T08:54:20.821Z",
+        "lambda": [
+          1.05,
+          1.526
+        ],
+        "probs": [
+          0.2538,
+          0.2711,
+          0.4751
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1292
+        ],
+        "over25": 0.4755,
+        "btts": 0.5161,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878924",
+      "kickoff": "2026-12-11T19:45:00.000Z",
+      "league": "bel.1",
+      "home": {
+        "id": "938",
+        "name": "Racing Genk"
+      },
+      "away": {
+        "id": "5579",
+        "name": "Oud-Heverlee Leuven"
+      },
+      "predicted": {
+        "at": "2026-12-11T08:54:20.821Z",
+        "lambda": [
+          1.851,
+          0.944
+        ],
+        "probs": [
+          0.5805,
+          0.2374,
+          0.182
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1132
+        ],
+        "over25": 0.5293,
+        "btts": 0.5213,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401880099",
+      "kickoff": "2026-12-11T20:00:00.000Z",
+      "league": "eng.2",
+      "home": {
+        "id": "358",
+        "name": "Bolton Wanderers"
+      },
+      "away": {
+        "id": "352",
+        "name": "Wrexham"
+      },
+      "predicted": {
+        "at": "2026-12-11T08:54:20.821Z",
+        "lambda": [
+          1.401,
+          1.553
+        ],
+        "probs": [
+          0.3373,
+          0.258,
+          0.4047
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1202
+        ],
+        "over25": 0.5665,
+        "btts": 0.601,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          20,
+          20
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401882773",
+      "kickoff": "2026-12-11T20:00:00.000Z",
+      "league": "esp.1",
+      "home": {
+        "id": "3751",
+        "name": "Elche"
+      },
+      "away": {
+        "id": "243",
+        "name": "Sevilla"
+      },
+      "predicted": {
+        "at": "2026-12-11T08:54:20.821Z",
+        "lambda": [
+          1.422,
+          1.697
+        ],
+        "probs": [
+          0.3166,
+          0.2481,
+          0.4353
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1131
+        ],
+        "over25": 0.6029,
+        "btts": 0.6261,
+        "conf": {
+          "level": 2,
+          "word": "medium"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401885375",
+      "kickoff": "2026-12-11T20:15:00.000Z",
+      "league": "por.1",
+      "home": {
+        "id": "21607",
+        "name": "Académico de Viseu"
+      },
+      "away": {
+        "id": "15784",
+        "name": "Arouca"
+      },
+      "predicted": {
+        "at": "2026-12-11T08:54:20.821Z",
+        "lambda": [
+          1.304,
+          1.154
+        ],
+        "probs": [
+          0.3923,
+          0.2873,
+          0.3204
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1366
+        ],
+        "over25": 0.4453,
+        "btts": 0.5065,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          13,
+          13
         ]
       },
       "market": null,
