@@ -1,0 +1,1398 @@
+{
+  "day": "2026-12-13",
+  "updatedAt": "2026-12-12T17:44:22.805Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401888222",
+      "kickoff": "2026-12-13T10:30:00.000Z",
+      "league": "tur.1",
+      "home": {
+        "id": "995",
+        "name": "Kocaelispor"
+      },
+      "away": {
+        "id": "996",
+        "name": "Genclerbirligi"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.281,
+          0.658
+        ],
+        "probs": [
+          0.5083,
+          0.3076,
+          0.1841
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          0,
+          0.1769
+        ],
+        "over25": 0.307,
+        "btts": 0.3556,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875514",
+      "kickoff": "2026-12-13T11:15:00.000Z",
+      "league": "ned.1",
+      "home": {
+        "id": "148",
+        "name": "PSV Eindhoven"
+      },
+      "away": {
+        "id": "3735",
+        "name": "Telstar"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          3.949,
+          0.889
+        ],
+        "probs": [
+          0.8849,
+          0.076,
+          0.0392
+        ],
+        "pick": "home",
+        "score": [
+          3,
+          0,
+          0.082
+        ],
+        "over25": 0.8599,
+        "btts": 0.579,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875007",
+      "kickoff": "2026-12-13T11:30:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "112",
+        "name": "Lazio"
+      },
+      "away": {
+        "id": "104",
+        "name": "AS Roma"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.343,
+          1.705
+        ],
+        "probs": [
+          0.2965,
+          0.2497,
+          0.4538
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1152
+        ],
+        "over25": 0.5875,
+        "btts": 0.6111,
+        "conf": {
+          "level": 2,
+          "word": "medium"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878919",
+      "kickoff": "2026-12-13T12:30:00.000Z",
+      "league": "bel.1",
+      "home": {
+        "id": "441",
+        "name": "Anderlecht"
+      },
+      "away": {
+        "id": "3616",
+        "name": "Royal Charleroi SC"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.334,
+          1.251
+        ],
+        "probs": [
+          0.3797,
+          0.2796,
+          0.3407
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1334
+        ],
+        "over25": 0.478,
+        "btts": 0.5335,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401882776",
+      "kickoff": "2026-12-13T13:00:00.000Z",
+      "league": "esp.1",
+      "home": {
+        "id": "1068",
+        "name": "Atlético Madrid"
+      },
+      "away": {
+        "id": "94",
+        "name": "Valencia"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          2.188,
+          0.913
+        ],
+        "probs": [
+          0.6588,
+          0.2019,
+          0.1392
+        ],
+        "pick": "home",
+        "score": [
+          2,
+          0,
+          0.1078
+        ],
+        "over25": 0.5989,
+        "btts": 0.5368,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          16,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401888224",
+      "kickoff": "2026-12-13T13:00:00.000Z",
+      "league": "tur.1",
+      "home": {
+        "id": "789",
+        "name": "Goztepe"
+      },
+      "away": {
+        "id": "7648",
+        "name": "Konyaspor"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.552,
+          0.828
+        ],
+        "probs": [
+          0.5372,
+          0.2699,
+          0.1929
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          0,
+          0.1366
+        ],
+        "over25": 0.4249,
+        "btts": 0.4508,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401888225",
+      "kickoff": "2026-12-13T13:00:00.000Z",
+      "league": "tur.1",
+      "home": {
+        "id": "7656",
+        "name": "Caykur Rizespor"
+      },
+      "away": {
+        "id": "7914",
+        "name": "Istanbul Basaksehir"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.612,
+          2.12
+        ],
+        "probs": [
+          0.2905,
+          0.2186,
+          0.4909
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          2,
+          0.0867
+        ],
+        "over25": 0.72,
+        "btts": 0.7094,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875512",
+      "kickoff": "2026-12-13T13:30:00.000Z",
+      "league": "ned.1",
+      "home": {
+        "id": "156",
+        "name": "Willem II"
+      },
+      "away": {
+        "id": "2726",
+        "name": "ADO Den Haag"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.436,
+          1.577
+        ],
+        "probs": [
+          0.3417,
+          0.2551,
+          0.4032
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.118
+        ],
+        "over25": 0.5797,
+        "btts": 0.6113,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875518",
+      "kickoff": "2026-12-13T13:30:00.000Z",
+      "league": "ned.1",
+      "home": {
+        "id": "145",
+        "name": "FC Groningen"
+      },
+      "away": {
+        "id": "142",
+        "name": "Feyenoord Rotterdam"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.706,
+          2.32
+        ],
+        "probs": [
+          0.28,
+          0.2065,
+          0.5134
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          2,
+          0.0819
+        ],
+        "over25": 0.7657,
+        "btts": 0.7422,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401874766",
+      "kickoff": "2026-12-13T14:00:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "110",
+        "name": "Internazionale"
+      },
+      "away": {
+        "id": "239",
+        "name": "Torino"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          3.725,
+          1.148
+        ],
+        "probs": [
+          0.8289,
+          0.1017,
+          0.0694
+        ],
+        "pick": "home",
+        "score": [
+          3,
+          1,
+          0.076
+        ],
+        "over25": 0.8635,
+        "btts": 0.6682,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401876372",
+      "kickoff": "2026-12-13T14:00:00.000Z",
+      "league": "fra.1",
+      "home": {
+        "id": "273",
+        "name": "Lorient"
+      },
+      "away": {
+        "id": "166",
+        "name": "Lille"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          0.841,
+          0.867
+        ],
+        "probs": [
+          0.3151,
+          0.3554,
+          0.3295
+        ],
+        "pick": "draw",
+        "score": [
+          0,
+          0,
+          0.1892
+        ],
+        "over25": 0.2448,
+        "btts": 0.3376,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878741",
+      "kickoff": "2026-12-13T14:00:00.000Z",
+      "league": "eng.1",
+      "home": {
+        "id": "366",
+        "name": "Sunderland"
+      },
+      "away": {
+        "id": "393",
+        "name": "Nottingham Forest"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          0.874,
+          0.962
+        ],
+        "probs": [
+          0.3059,
+          0.3405,
+          0.3536
+        ],
+        "pick": "away",
+        "score": [
+          0,
+          0,
+          0.1675
+        ],
+        "over25": 0.2791,
+        "btts": 0.3681,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878745",
+      "kickoff": "2026-12-13T14:00:00.000Z",
+      "league": "eng.1",
+      "home": {
+        "id": "331",
+        "name": "Brighton & Hove Albion"
+      },
+      "away": {
+        "id": "368",
+        "name": "Everton"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.617,
+          0.658
+        ],
+        "probs": [
+          0.5992,
+          0.2581,
+          0.1427
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          0,
+          0.1597
+        ],
+        "over25": 0.3972,
+        "btts": 0.3929,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878746",
+      "kickoff": "2026-12-13T14:00:00.000Z",
+      "league": "eng.1",
+      "home": {
+        "id": "359",
+        "name": "Arsenal"
+      },
+      "away": {
+        "id": "349",
+        "name": "AFC Bournemouth"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.716,
+          0.77
+        ],
+        "probs": [
+          0.5932,
+          0.2485,
+          0.1583
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          0,
+          0.1362
+        ],
+        "over25": 0.4527,
+        "btts": 0.4471,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401880096",
+      "kickoff": "2026-12-13T14:00:00.000Z",
+      "league": "eng.2",
+      "home": {
+        "id": "314",
+        "name": "Lincoln City"
+      },
+      "away": {
+        "id": "381",
+        "name": "Norwich City"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.137,
+          1.976
+        ],
+        "probs": [
+          0.209,
+          0.2287,
+          0.5623
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1059
+        ],
+        "over25": 0.6016,
+        "btts": 0.591,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          20,
+          20
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401884706",
+      "kickoff": "2026-12-13T14:30:00.000Z",
+      "league": "ger.1",
+      "home": {
+        "id": "2950",
+        "name": "Mainz"
+      },
+      "away": {
+        "id": "126",
+        "name": "SC Freiburg"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.42,
+          1.593
+        ],
+        "probs": [
+          0.3347,
+          0.2548,
+          0.4105
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1179
+        ],
+        "over25": 0.5795,
+        "btts": 0.6107,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          12,
+          12
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878311",
+      "kickoff": "2026-12-13T15:00:00.000Z",
+      "league": "sco.1",
+      "home": {
+        "id": "262",
+        "name": "Heart of Midlothian"
+      },
+      "away": {
+        "id": "266",
+        "name": "Motherwell"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          2.392,
+          1.04
+        ],
+        "probs": [
+          0.668,
+          0.1886,
+          0.1434
+        ],
+        "pick": "home",
+        "score": [
+          2,
+          1,
+          0.0962
+        ],
+        "over25": 0.6664,
+        "btts": 0.5923,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          16,
+          17
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878918",
+      "kickoff": "2026-12-13T15:00:00.000Z",
+      "league": "bel.1",
+      "home": {
+        "id": "570",
+        "name": "Club Brugge"
+      },
+      "away": {
+        "id": "606",
+        "name": "KVC Westerlo"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          3.936,
+          1.252
+        ],
+        "probs": [
+          0.8336,
+          0.0966,
+          0.0699
+        ],
+        "pick": "home",
+        "score": [
+          3,
+          1,
+          0.0716
+        ],
+        "over25": 0.8895,
+        "btts": 0.7017,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401882774",
+      "kickoff": "2026-12-13T15:15:00.000Z",
+      "league": "esp.1",
+      "home": {
+        "id": "90",
+        "name": "Deportivo"
+      },
+      "away": {
+        "id": "93",
+        "name": "Athletic Club"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.166,
+          1.602
+        ],
+        "probs": [
+          0.2706,
+          0.2618,
+          0.4676
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1243
+        ],
+        "over25": 0.5228,
+        "btts": 0.5567,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401885370",
+      "kickoff": "2026-12-13T15:30:00.000Z",
+      "league": "por.1",
+      "home": {
+        "id": "3696",
+        "name": "Moreirense"
+      },
+      "away": {
+        "id": "12698",
+        "name": "FC Famalicao"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.15,
+          1.506
+        ],
+        "probs": [
+          0.2826,
+          0.2704,
+          0.447
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1289
+        ],
+        "over25": 0.4957,
+        "btts": 0.5392,
+        "conf": {
+          "level": 2,
+          "word": "medium"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401885374",
+      "kickoff": "2026-12-13T15:30:00.000Z",
+      "league": "por.1",
+      "home": {
+        "id": "21581",
+        "name": "Casa Pia"
+      },
+      "away": {
+        "id": "3472",
+        "name": "C.D. Nacional"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.148,
+          1.074
+        ],
+        "probs": [
+          0.3658,
+          0.3054,
+          0.3289
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1417
+        ],
+        "over25": 0.3832,
+        "btts": 0.4576,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875519",
+      "kickoff": "2026-12-13T15:45:00.000Z",
+      "league": "ned.1",
+      "home": {
+        "id": "140",
+        "name": "AZ Alkmaar"
+      },
+      "away": {
+        "id": "147",
+        "name": "NEC Nijmegen"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.943,
+          1.462
+        ],
+        "probs": [
+          0.4834,
+          0.2312,
+          0.2853
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1
+        ],
+        "over25": 0.6612,
+        "btts": 0.6638,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401888223",
+      "kickoff": "2026-12-13T16:00:00.000Z",
+      "league": "tur.1",
+      "home": {
+        "id": "436",
+        "name": "Fenerbahce"
+      },
+      "away": {
+        "id": "997",
+        "name": "Trabzonspor"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.482,
+          1.343
+        ],
+        "probs": [
+          0.3987,
+          0.265,
+          0.3363
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1251
+        ],
+        "over25": 0.5365,
+        "btts": 0.5782,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401876369",
+      "kickoff": "2026-12-13T16:15:00.000Z",
+      "league": "fra.1",
+      "home": {
+        "id": "169",
+        "name": "Stade Rennais"
+      },
+      "away": {
+        "id": "174",
+        "name": "AS Monaco"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          2.196,
+          2.062
+        ],
+        "probs": [
+          0.4214,
+          0.2074,
+          0.3712
+        ],
+        "pick": "home",
+        "score": [
+          2,
+          2,
+          0.0725
+        ],
+        "over25": 0.7973,
+        "btts": 0.7796,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401879208",
+      "kickoff": "2026-12-13T16:30:00.000Z",
+      "league": "eng.1",
+      "home": {
+        "id": "388",
+        "name": "Coventry City"
+      },
+      "away": {
+        "id": "362",
+        "name": "Aston Villa"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.488,
+          1.938
+        ],
+        "probs": [
+          0.2919,
+          0.2312,
+          0.4769
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.0994
+        ],
+        "over25": 0.6653,
+        "btts": 0.6683,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401884707",
+      "kickoff": "2026-12-13T16:30:00.000Z",
+      "league": "ger.1",
+      "home": {
+        "id": "7911",
+        "name": "TSG Hoffenheim"
+      },
+      "away": {
+        "id": "132",
+        "name": "Bayern Munich"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          0.965,
+          2.769
+        ],
+        "probs": [
+          0.1008,
+          0.1532,
+          0.746
+        ],
+        "pick": "away",
+        "score": [
+          0,
+          2,
+          0.0916
+        ],
+        "over25": 0.7202,
+        "btts": 0.5841,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          12,
+          12
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401874761",
+      "kickoff": "2026-12-13T17:00:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "115",
+        "name": "Parma"
+      },
+      "away": {
+        "id": "109",
+        "name": "Fiorentina"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.052,
+          1.35
+        ],
+        "probs": [
+          0.284,
+          0.2881,
+          0.4279
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1363
+        ],
+        "over25": 0.4309,
+        "btts": 0.4898,
+        "conf": {
+          "level": 2,
+          "word": "medium"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878916",
+      "kickoff": "2026-12-13T17:30:00.000Z",
+      "league": "bel.1",
+      "home": {
+        "id": "7879",
+        "name": "KV Mechelen"
+      },
+      "away": {
+        "id": "5807",
+        "name": "Union St.-Gilloise"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          0.637,
+          2.624
+        ],
+        "probs": [
+          0.0636,
+          0.1426,
+          0.7938
+        ],
+        "pick": "away",
+        "score": [
+          0,
+          2,
+          0.1321
+        ],
+        "over25": 0.6324,
+        "btts": 0.4408,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401882768",
+      "kickoff": "2026-12-13T17:30:00.000Z",
+      "league": "esp.1",
+      "home": {
+        "id": "89",
+        "name": "Real Sociedad"
+      },
+      "away": {
+        "id": "2922",
+        "name": "Getafe"
+      },
+      "predicted": {
+        "at": "2026-12-12T17:44:22.805Z",
+        "lambda": [
+          1.721,
+          0.847
+        ],
+        "probs": [
+          0.5745,
+          0.2498,
+          0.1757
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          0,
+          0.1253
+        ],
+        "over25": 0.4736,
+        "btts": 0.4758,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          16,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
