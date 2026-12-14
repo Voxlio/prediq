@@ -1,0 +1,294 @@
+{
+  "day": "2026-12-14",
+  "updatedAt": "2026-12-14T00:31:50.025Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401888228",
+      "kickoff": "2026-12-14T17:00:00.000Z",
+      "league": "tur.1",
+      "home": {
+        "id": "20070",
+        "name": "Gaziantep FK"
+      },
+      "away": {
+        "id": "1895",
+        "name": "Besiktas"
+      },
+      "predicted": {
+        "at": "2026-12-14T00:31:50.025Z",
+        "lambda": [
+          0.845,
+          2.665
+        ],
+        "probs": [
+          0.0902,
+          0.1542,
+          0.7556
+        ],
+        "pick": "away",
+        "score": [
+          0,
+          2,
+          0.1063
+        ],
+        "over25": 0.6808,
+        "btts": 0.5346,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875032",
+      "kickoff": "2026-12-14T17:30:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "105",
+        "name": "Atalanta"
+      },
+      "away": {
+        "id": "3263",
+        "name": "Genoa"
+      },
+      "predicted": {
+        "at": "2026-12-14T00:31:50.025Z",
+        "lambda": [
+          1.941,
+          1.207
+        ],
+        "probs": [
+          0.5385,
+          0.2324,
+          0.2291
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1066
+        ],
+        "over25": 0.6091,
+        "btts": 0.6063,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401874783",
+      "kickoff": "2026-12-14T19:45:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "111",
+        "name": "Juventus"
+      },
+      "away": {
+        "id": "4007",
+        "name": "Monza"
+      },
+      "predicted": {
+        "at": "2026-12-14T00:31:50.025Z",
+        "lambda": [
+          2.351,
+          1.033
+        ],
+        "probs": [
+          0.6621,
+          0.1919,
+          0.146
+        ],
+        "pick": "home",
+        "score": [
+          2,
+          1,
+          0.0968
+        ],
+        "over25": 0.657,
+        "btts": 0.5875,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401879205",
+      "kickoff": "2026-12-14T20:00:00.000Z",
+      "league": "eng.1",
+      "home": {
+        "id": "306",
+        "name": "Hull City"
+      },
+      "away": {
+        "id": "367",
+        "name": "Tottenham Hotspur"
+      },
+      "predicted": {
+        "at": "2026-12-14T00:31:50.025Z",
+        "lambda": [
+          1.153,
+          0.992
+        ],
+        "probs": [
+          0.3856,
+          0.3106,
+          0.3038
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1419
+        ],
+        "over25": 0.3624,
+        "btts": 0.4385,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401882772",
+      "kickoff": "2026-12-14T20:00:00.000Z",
+      "league": "esp.1",
+      "home": {
+        "id": "88",
+        "name": "Espanyol"
+      },
+      "away": {
+        "id": "85",
+        "name": "Celta Vigo"
+      },
+      "predicted": {
+        "at": "2026-12-14T00:31:50.025Z",
+        "lambda": [
+          0.985,
+          0.866
+        ],
+        "probs": [
+          0.3628,
+          0.3386,
+          0.2987
+        ],
+        "pick": "home",
+        "score": [
+          0,
+          0,
+          0.1651
+        ],
+        "over25": 0.2832,
+        "btts": 0.3711,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401885368",
+      "kickoff": "2026-12-14T20:15:00.000Z",
+      "league": "por.1",
+      "home": {
+        "id": "1929",
+        "name": "Benfica"
+      },
+      "away": {
+        "id": "2994",
+        "name": "Braga"
+      },
+      "predicted": {
+        "at": "2026-12-14T00:31:50.025Z",
+        "lambda": [
+          2.354,
+          0.8
+        ],
+        "probs": [
+          0.7157,
+          0.1795,
+          0.1048
+        ],
+        "pick": "home",
+        "score": [
+          2,
+          0,
+          0.1182
+        ],
+        "over25": 0.6105,
+        "btts": 0.5033,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
