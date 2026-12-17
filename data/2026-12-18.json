@@ -1,6 +1,6 @@
 {
   "day": "2026-12-18",
-  "updatedAt": "2026-12-17T17:39:37.269Z",
+  "updatedAt": "2026-12-17T21:47:31.397Z",
   "records": [
     {
       "v": 1,
@@ -137,6 +137,246 @@
         "seen": [
           15,
           15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875503",
+      "kickoff": "2026-12-18T19:00:00.000Z",
+      "league": "ned.1",
+      "home": {
+        "id": "3735",
+        "name": "Telstar"
+      },
+      "away": {
+        "id": "156",
+        "name": "Willem II"
+      },
+      "predicted": {
+        "at": "2026-12-17T21:47:31.397Z",
+        "lambda": [
+          1.856,
+          1.079
+        ],
+        "probs": [
+          0.5489,
+          0.2391,
+          0.212
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1128
+        ],
+        "over25": 0.562,
+        "btts": 0.5632,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          16,
+          16
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401884700",
+      "kickoff": "2026-12-18T19:30:00.000Z",
+      "league": "ger.1",
+      "home": {
+        "id": "132",
+        "name": "Bayern Munich"
+      },
+      "away": {
+        "id": "137",
+        "name": "Werder Bremen"
+      },
+      "predicted": {
+        "at": "2026-12-17T21:47:31.397Z",
+        "lambda": [
+          3.222,
+          0.91
+        ],
+        "probs": [
+          0.8151,
+          0.1171,
+          0.0678
+        ],
+        "pick": "home",
+        "score": [
+          3,
+          0,
+          0.0896
+        ],
+        "over25": 0.7802,
+        "btts": 0.5766,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          13,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401874996",
+      "kickoff": "2026-12-18T19:45:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "113",
+        "name": "Lecce"
+      },
+      "away": {
+        "id": "110",
+        "name": "Internazionale"
+      },
+      "predicted": {
+        "at": "2026-12-17T21:47:31.397Z",
+        "lambda": [
+          0.948,
+          2.934
+        ],
+        "probs": [
+          0.0879,
+          0.1396,
+          0.7726
+        ],
+        "pick": "away",
+        "score": [
+          0,
+          2,
+          0.0888
+        ],
+        "over25": 0.7439,
+        "btts": 0.5835,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878914",
+      "kickoff": "2026-12-18T19:45:00.000Z",
+      "league": "bel.1",
+      "home": {
+        "id": "17544",
+        "name": "Antwerp"
+      },
+      "away": {
+        "id": "5579",
+        "name": "Oud-Heverlee Leuven"
+      },
+      "predicted": {
+        "at": "2026-12-17T21:47:31.397Z",
+        "lambda": [
+          1.381,
+          1.278
+        ],
+        "probs": [
+          0.3865,
+          0.2749,
+          0.3386
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.131
+        ],
+        "over25": 0.4961,
+        "btts": 0.5474,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401880078",
+      "kickoff": "2026-12-18T20:00:00.000Z",
+      "league": "eng.2",
+      "home": {
+        "id": "383",
+        "name": "West Bromwich Albion"
+      },
+      "away": {
+        "id": "398",
+        "name": "Sheffield United"
+      },
+      "predicted": {
+        "at": "2026-12-17T21:47:31.397Z",
+        "lambda": [
+          1.367,
+          1.115
+        ],
+        "probs": [
+          0.4181,
+          0.2838,
+          0.2981
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.135
+        ],
+        "over25": 0.4517,
+        "btts": 0.5085,
+        "conf": {
+          "level": 2,
+          "word": "medium"
+        },
+        "seen": [
+          21,
+          21
         ]
       },
       "market": null,
