@@ -1,0 +1,54 @@
+{
+  "day": "2026-12-17",
+  "updatedAt": "2026-12-17T01:42:17.502Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401915731",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "league": "uefa.europa.conf",
+      "home": {
+        "id": "139",
+        "name": "Ajax Amsterdam"
+      },
+      "away": {
+        "id": "2922",
+        "name": "Getafe"
+      },
+      "predicted": {
+        "at": "2026-12-17T01:42:17.502Z",
+        "lambda": [
+          1.903,
+          0.441
+        ],
+        "probs": [
+          0.7232,
+          0.2047,
+          0.0721
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          0,
+          0.1777
+        ],
+        "over25": 0.4156,
+        "btts": 0.3084,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          16,
+          16
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
