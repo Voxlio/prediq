@@ -1,0 +1,150 @@
+{
+  "day": "2026-12-18",
+  "updatedAt": "2026-12-17T17:39:37.269Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401888219",
+      "kickoff": "2026-12-18T17:00:00.000Z",
+      "league": "tur.1",
+      "home": {
+        "id": "6870",
+        "name": "Kasimpasa"
+      },
+      "away": {
+        "id": "436",
+        "name": "Fenerbahce"
+      },
+      "predicted": {
+        "at": "2026-12-17T17:39:37.269Z",
+        "lambda": [
+          1.054,
+          2.103
+        ],
+        "probs": [
+          0.176,
+          0.2153,
+          0.6086
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1
+        ],
+        "over25": 0.6109,
+        "btts": 0.5775,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401888363",
+      "kickoff": "2026-12-18T17:00:00.000Z",
+      "league": "tur.1",
+      "home": {
+        "id": "132335",
+        "name": "Amed SFK"
+      },
+      "away": {
+        "id": "789",
+        "name": "Goztepe"
+      },
+      "predicted": {
+        "at": "2026-12-17T17:39:37.269Z",
+        "lambda": [
+          1.568,
+          1.448
+        ],
+        "probs": [
+          0.3986,
+          0.2552,
+          0.3462
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1179
+        ],
+        "over25": 0.5803,
+        "btts": 0.6121,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875016",
+      "kickoff": "2026-12-18T17:30:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "4057",
+        "name": "Frosinone"
+      },
+      "away": {
+        "id": "112",
+        "name": "Lazio"
+      },
+      "predicted": {
+        "at": "2026-12-17T17:39:37.269Z",
+        "lambda": [
+          1.57,
+          2.187
+        ],
+        "probs": [
+          0.2717,
+          0.2148,
+          0.5135
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          2,
+          0.0877
+        ],
+        "over25": 0.724,
+        "btts": 0.7078,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
