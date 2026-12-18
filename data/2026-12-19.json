@@ -1,0 +1,54 @@
+{
+  "day": "2026-12-19",
+  "updatedAt": "2026-12-18T11:59:35.997Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401888217",
+      "kickoff": "2026-12-19T10:30:00.000Z",
+      "league": "tur.1",
+      "home": {
+        "id": "7648",
+        "name": "Konyaspor"
+      },
+      "away": {
+        "id": "20729",
+        "name": "Eyupspor"
+      },
+      "predicted": {
+        "at": "2026-12-18T11:59:35.997Z",
+        "lambda": [
+          1.819,
+          0.59
+        ],
+        "probs": [
+          0.6647,
+          0.2272,
+          0.1081
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          0,
+          0.1577
+        ],
+        "over25": 0.4326,
+        "btts": 0.3793,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
