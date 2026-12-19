@@ -1,0 +1,150 @@
+{
+  "day": "2026-12-20",
+  "updatedAt": "2026-12-19T11:30:03.230Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401888362",
+      "kickoff": "2026-12-20T10:30:00.000Z",
+      "league": "tur.1",
+      "home": {
+        "id": "996",
+        "name": "Genclerbirligi"
+      },
+      "away": {
+        "id": "132334",
+        "name": "Çorum FK"
+      },
+      "predicted": {
+        "at": "2026-12-19T11:30:03.230Z",
+        "lambda": [
+          1.514,
+          1.311
+        ],
+        "probs": [
+          0.4137,
+          0.2642,
+          0.3221
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1248
+        ],
+        "over25": 0.5364,
+        "btts": 0.5768,
+        "conf": {
+          "level": 2,
+          "word": "medium"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875506",
+      "kickoff": "2026-12-20T11:15:00.000Z",
+      "league": "ned.1",
+      "home": {
+        "id": "147",
+        "name": "NEC Nijmegen"
+      },
+      "away": {
+        "id": "2726",
+        "name": "ADO Den Haag"
+      },
+      "predicted": {
+        "at": "2026-12-19T11:30:03.230Z",
+        "lambda": [
+          2.334,
+          1.068
+        ],
+        "probs": [
+          0.6512,
+          0.1948,
+          0.154
+        ],
+        "pick": "home",
+        "score": [
+          2,
+          1,
+          0.0969
+        ],
+        "over25": 0.6606,
+        "btts": 0.5976,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          16,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401874836",
+      "kickoff": "2026-12-20T11:30:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "109",
+        "name": "Fiorentina"
+      },
+      "away": {
+        "id": "107",
+        "name": "Bologna"
+      },
+      "predicted": {
+        "at": "2026-12-19T11:30:03.230Z",
+        "lambda": [
+          1.148,
+          1.578
+        ],
+        "probs": [
+          0.2701,
+          0.2642,
+          0.4657
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1257
+        ],
+        "over25": 0.5127,
+        "btts": 0.549,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
