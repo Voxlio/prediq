@@ -1,0 +1,102 @@
+{
+  "day": "2026-12-22",
+  "updatedAt": "2026-12-21T22:22:42.435Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401885363",
+      "kickoff": "2026-12-22T18:45:00.000Z",
+      "league": "por.1",
+      "home": {
+        "id": "2994",
+        "name": "Braga"
+      },
+      "away": {
+        "id": "21607",
+        "name": "Académico de Viseu"
+      },
+      "predicted": {
+        "at": "2026-12-21T22:22:42.435Z",
+        "lambda": [
+          1.905,
+          0.961
+        ],
+        "probs": [
+          0.5885,
+          0.2322,
+          0.1793
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1105
+        ],
+        "over25": 0.546,
+        "btts": 0.5317,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401885358",
+      "kickoff": "2026-12-22T20:45:00.000Z",
+      "league": "por.1",
+      "home": {
+        "id": "2250",
+        "name": "Sporting CP"
+      },
+      "away": {
+        "id": "12216",
+        "name": "Estoril"
+      },
+      "predicted": {
+        "at": "2026-12-21T22:22:42.435Z",
+        "lambda": [
+          3.242,
+          0.7
+        ],
+        "probs": [
+          0.8534,
+          0.1012,
+          0.0453
+        ],
+        "pick": "home",
+        "score": [
+          3,
+          0,
+          0.1104
+        ],
+        "over25": 0.7528,
+        "btts": 0.4865,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          14,
+          13
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
