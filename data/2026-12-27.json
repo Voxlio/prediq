@@ -1,6 +1,6 @@
 {
   "day": "2026-12-27",
-  "updatedAt": "2026-12-26T17:20:16.737Z",
+  "updatedAt": "2026-12-26T21:24:13.235Z",
   "records": [
     {
       "v": 1,
@@ -277,6 +277,150 @@
         "conf": {
           "level": 1,
           "word": "low"
+        },
+        "seen": [
+          16,
+          16
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878904",
+      "kickoff": "2026-12-27T17:30:00.000Z",
+      "league": "bel.1",
+      "home": {
+        "id": "3611",
+        "name": "KAA Gent"
+      },
+      "away": {
+        "id": "17544",
+        "name": "Antwerp"
+      },
+      "predicted": {
+        "at": "2026-12-26T21:24:13.235Z",
+        "lambda": [
+          1.75,
+          1.099
+        ],
+        "probs": [
+          0.5196,
+          0.2491,
+          0.2313
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.118
+        ],
+        "over25": 0.5421,
+        "btts": 0.5575,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878900",
+      "kickoff": "2026-12-27T18:15:00.000Z",
+      "league": "bel.1",
+      "home": {
+        "id": "7879",
+        "name": "KV Mechelen"
+      },
+      "away": {
+        "id": "4691",
+        "name": "Zulte-Waregem"
+      },
+      "predicted": {
+        "at": "2026-12-26T21:24:13.235Z",
+        "lambda": [
+          1.54,
+          2.004
+        ],
+        "probs": [
+          0.2929,
+          0.2263,
+          0.4807
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.0945
+        ],
+        "over25": 0.6873,
+        "btts": 0.6852,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878735",
+      "kickoff": "2026-12-27T19:00:00.000Z",
+      "league": "eng.1",
+      "home": {
+        "id": "384",
+        "name": "Crystal Palace"
+      },
+      "away": {
+        "id": "359",
+        "name": "Arsenal"
+      },
+      "predicted": {
+        "at": "2026-12-26T21:24:13.235Z",
+        "lambda": [
+          0.915,
+          2.423
+        ],
+        "probs": [
+          0.1189,
+          0.1797,
+          0.7014
+        ],
+        "pick": "away",
+        "score": [
+          0,
+          2,
+          0.1042
+        ],
+        "over25": 0.6482,
+        "btts": 0.5512,
+        "conf": {
+          "level": 4,
+          "word": "high"
         },
         "seen": [
           16,
