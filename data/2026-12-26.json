@@ -1,6 +1,6 @@
 {
   "day": "2026-12-26",
-  "updatedAt": "2026-12-25T18:20:13.283Z",
+  "updatedAt": "2026-12-26T00:54:44.495Z",
   "records": [
     {
       "v": 1,
@@ -1241,6 +1241,150 @@
         "seen": [
           19,
           17
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878898",
+      "kickoff": "2026-12-26T19:45:00.000Z",
+      "league": "bel.1",
+      "home": {
+        "id": "559",
+        "name": "Standard Liege"
+      },
+      "away": {
+        "id": "5807",
+        "name": "Union St.-Gilloise"
+      },
+      "predicted": {
+        "at": "2026-12-26T00:54:44.495Z",
+        "lambda": [
+          0.759,
+          2.043
+        ],
+        "probs": [
+          0.1229,
+          0.2096,
+          0.6675
+        ],
+        "pick": "away",
+        "score": [
+          0,
+          2,
+          0.1266
+        ],
+        "over25": 0.5309,
+        "btts": 0.4686,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878899",
+      "kickoff": "2026-12-26T19:45:00.000Z",
+      "league": "bel.1",
+      "home": {
+        "id": "131235",
+        "name": "RAAL La Louvière"
+      },
+      "away": {
+        "id": "13450",
+        "name": "Waasland-Beveren"
+      },
+      "predicted": {
+        "at": "2026-12-26T00:54:44.495Z",
+        "lambda": [
+          1.406,
+          1.372
+        ],
+        "probs": [
+          0.3737,
+          0.2683,
+          0.358
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1271
+        ],
+        "over25": 0.5253,
+        "btts": 0.5706,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878732",
+      "kickoff": "2026-12-26T20:00:00.000Z",
+      "league": "eng.1",
+      "home": {
+        "id": "361",
+        "name": "Newcastle United"
+      },
+      "away": {
+        "id": "382",
+        "name": "Manchester City"
+      },
+      "predicted": {
+        "at": "2026-12-26T00:54:44.495Z",
+        "lambda": [
+          1.449,
+          1.661
+        ],
+        "probs": [
+          0.3294,
+          0.2495,
+          0.4211
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1138
+        ],
+        "over25": 0.601,
+        "btts": 0.6263,
+        "conf": {
+          "level": 2,
+          "word": "medium"
+        },
+        "seen": [
+          16,
+          16
         ]
       },
       "market": null,
