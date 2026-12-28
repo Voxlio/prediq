@@ -1,6 +1,6 @@
 {
   "day": "2026-12-28",
-  "updatedAt": "2026-12-27T19:26:24.623Z",
+  "updatedAt": "2026-12-28T00:35:01.665Z",
   "records": [
     {
       "v": 1,
@@ -85,6 +85,54 @@
         "conf": {
           "level": 2,
           "word": "medium"
+        },
+        "seen": [
+          15,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401885352",
+      "kickoff": "2026-12-28T20:45:00.000Z",
+      "league": "por.1",
+      "home": {
+        "id": "437",
+        "name": "FC Porto"
+      },
+      "away": {
+        "id": "3472",
+        "name": "C.D. Nacional"
+      },
+      "predicted": {
+        "at": "2026-12-28T00:35:01.665Z",
+        "lambda": [
+          2.748,
+          0.548
+        ],
+        "probs": [
+          0.8284,
+          0.1244,
+          0.0472
+        ],
+        "pick": "home",
+        "score": [
+          2,
+          0,
+          0.14
+        ],
+        "over25": 0.6394,
+        "btts": 0.3979,
+        "conf": {
+          "level": 4,
+          "word": "high"
         },
         "seen": [
           15,
