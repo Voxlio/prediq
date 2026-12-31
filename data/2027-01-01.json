@@ -1,0 +1,54 @@
+{
+  "day": "2027-01-01",
+  "updatedAt": "2026-12-31T13:54:54.706Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401879660",
+      "kickoff": "2027-01-01T12:30:00.000Z",
+      "league": "eng.2",
+      "home": {
+        "id": "391",
+        "name": "Millwall"
+      },
+      "away": {
+        "id": "380",
+        "name": "Wolverhampton Wanderers"
+      },
+      "predicted": {
+        "at": "2026-12-31T13:54:54.706Z",
+        "lambda": [
+          1.353,
+          1.226
+        ],
+        "probs": [
+          0.3902,
+          0.2796,
+          0.3302
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1334
+        ],
+        "over25": 0.4763,
+        "btts": 0.5314,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          24,
+          24
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
