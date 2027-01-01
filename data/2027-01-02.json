@@ -1,0 +1,294 @@
+{
+  "day": "2027-01-02",
+  "updatedAt": "2027-01-01T14:31:05.928Z",
+  "records": [
+    {
+      "v": 1,
+      "id": "401875057",
+      "kickoff": "2027-01-02T11:30:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "2925",
+        "name": "Cagliari"
+      },
+      "away": {
+        "id": "3263",
+        "name": "Genoa"
+      },
+      "predicted": {
+        "at": "2027-01-01T14:31:05.928Z",
+        "lambda": [
+          1.022,
+          0.985
+        ],
+        "probs": [
+          0.3477,
+          0.324,
+          0.3283
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1434
+        ],
+        "over25": 0.3253,
+        "btts": 0.4093,
+        "conf": {
+          "level": 1,
+          "word": "low"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878290",
+      "kickoff": "2027-01-02T12:30:00.000Z",
+      "league": "sco.1",
+      "home": {
+        "id": "261",
+        "name": "Dundee"
+      },
+      "away": {
+        "id": "264",
+        "name": "Dundee United"
+      },
+      "predicted": {
+        "at": "2027-01-01T14:31:05.928Z",
+        "lambda": [
+          1.334,
+          1.675
+        ],
+        "probs": [
+          0.2994,
+          0.252,
+          0.4485
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          1,
+          0.1169
+        ],
+        "over25": 0.5789,
+        "btts": 0.6053,
+        "conf": {
+          "level": 2,
+          "word": "medium"
+        },
+        "seen": [
+          17,
+          16
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401878728",
+      "kickoff": "2027-01-02T12:30:00.000Z",
+      "league": "eng.1",
+      "home": {
+        "id": "331",
+        "name": "Brighton & Hove Albion"
+      },
+      "away": {
+        "id": "360",
+        "name": "Manchester United"
+      },
+      "predicted": {
+        "at": "2027-01-01T14:31:05.928Z",
+        "lambda": [
+          2.067,
+          0.86
+        ],
+        "probs": [
+          0.6475,
+          0.2119,
+          0.1407
+        ],
+        "pick": "home",
+        "score": [
+          2,
+          0,
+          0.1144
+        ],
+        "over25": 0.5603,
+        "btts": 0.5097,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          16,
+          16
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401882750",
+      "kickoff": "2027-01-02T13:00:00.000Z",
+      "league": "esp.1",
+      "home": {
+        "id": "101",
+        "name": "Rayo Vallecano"
+      },
+      "away": {
+        "id": "1068",
+        "name": "Atlético Madrid"
+      },
+      "predicted": {
+        "at": "2027-01-01T14:31:05.928Z",
+        "lambda": [
+          1.053,
+          2.161
+        ],
+        "probs": [
+          0.1693,
+          0.2099,
+          0.6208
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          2,
+          0.0988
+        ],
+        "over25": 0.6228,
+        "btts": 0.5815,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          14,
+          15
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875014",
+      "kickoff": "2027-01-02T14:00:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "109",
+        "name": "Fiorentina"
+      },
+      "away": {
+        "id": "112",
+        "name": "Lazio"
+      },
+      "predicted": {
+        "at": "2027-01-01T14:31:05.928Z",
+        "lambda": [
+          1.158,
+          2.424
+        ],
+        "probs": [
+          0.1615,
+          0.1906,
+          0.6479
+        ],
+        "pick": "away",
+        "score": [
+          1,
+          2,
+          0.0947
+        ],
+        "over25": 0.694,
+        "btts": 0.6297,
+        "conf": {
+          "level": 4,
+          "word": "high"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    },
+    {
+      "v": 1,
+      "id": "401875042",
+      "kickoff": "2027-01-02T14:00:00.000Z",
+      "league": "ita.1",
+      "home": {
+        "id": "239",
+        "name": "Torino"
+      },
+      "away": {
+        "id": "17530",
+        "name": "Venezia"
+      },
+      "predicted": {
+        "at": "2027-01-01T14:31:05.928Z",
+        "lambda": [
+          1.568,
+          0.93
+        ],
+        "probs": [
+          0.5153,
+          0.2681,
+          0.2166
+        ],
+        "pick": "home",
+        "score": [
+          1,
+          1,
+          0.1271
+        ],
+        "over25": 0.4558,
+        "btts": 0.4866,
+        "conf": {
+          "level": 3,
+          "word": "moderate"
+        },
+        "seen": [
+          14,
+          14
+        ]
+      },
+      "market": null,
+      "model": {
+        "rev": "1.0",
+        "hash": "24054664"
+      },
+      "result": null
+    }
+  ]
+}
